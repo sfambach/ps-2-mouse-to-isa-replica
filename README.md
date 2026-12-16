@@ -32,6 +32,7 @@ The card looks like a serial port (8250/16450 subset) to the PC, so any standard
 | `CPLD/` | VHDL source and test bench |
 | `MCU/main.c` | firmware source (`make` with avr-gcc) |
 | `MISC/Prog_pinout.jpg` | programming header pinout (photo) |
+| `3d-print/` | 3D-printable ISA bracket with PS/2 cut-out (STL, OpenSCAD, drawing; CERN-OHL-S v2) |
 
 Note: `BIN/fuses.BIN` contains program data, not fuse values.
 
@@ -84,7 +85,7 @@ all ISA signals (SA0–SA9, D0–D7, IOR, IOW, AEN, RESET, IRQ3/4) and the CPLD 
 
 ## License
 
-GPL-3.0, see [LICENSE](LICENSE) (unchanged from upstream).
+GPL-3.0, see [LICENSE](LICENSE) (unchanged from upstream). Exception: `3d-print/` is CERN-OHL-S v2 (derived from skiselev/isa8_eth).
 
 ## Authors
 
